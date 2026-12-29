@@ -3,7 +3,7 @@
     "style": {
       "backgroundColor": "#FFFFFF00",
       "color": "var(--success)",
-      "textAlign": "left"
+      "textAlign": "right"
     }
   }
 }
